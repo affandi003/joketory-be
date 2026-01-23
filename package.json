@@ -42,6 +42,7 @@
     "installId": "98103ca3086ed638a0300ac73994acc5769195f773fb5ac6fbf2e459aa22e65d"
   },
   "devDependencies": {
-    "@tailwindcss/forms": "^0.5.11"
+    "@tailwindcss/forms": "^0.5.11",
+    "vite": "^5.4.21"
   }
 }
